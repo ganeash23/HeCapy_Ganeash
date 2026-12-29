@@ -1,0 +1,6 @@
+num=[10,4,23,26,98,76,56,70,66,]
+a=sorted(set(num))
+if len(a)>=2:
+    print(a[-2])
+else:
+    print("No second largest number")
